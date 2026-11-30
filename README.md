@@ -16,7 +16,7 @@ BizAssist answers coffee shop business questions from the correct source. It rou
 3. Use the Gradio link printed by the interface cell. Try the preset questions.
 4. Review the saved metrics, charts and manual evaluation. Export an evidence ZIP only if needed.
 
-The notebook clones the public repository directly. **No manual ZIP upload is required.** A fresh runtime requires internet access to GitHub and model downloads.
+The notebook clones the public repository directly. A fresh runtime requires internet access to GitHub and model downloads.
 
 ## Run locally
 
